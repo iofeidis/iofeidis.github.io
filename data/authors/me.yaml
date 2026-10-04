@@ -13,7 +13,9 @@ status:
   icon: ""
 role: Ph.D. Candidate, Electrical & Computer Engineering
 bio: |
-  I’m a Ph.D. candidate in Electrical and Computer Engineering at Yale, advised by Prof. [Leandros Tassiulas](https://engineering.yale.edu/research-and-faculty/faculty-directory/leandros-tassiulas). My research sits at the intersection of AI and networked systems, with a focus on Collaborative Learning (Federated, Split) for multimodal models under communication and compute constraints. Before the Ph.D., I was a Research Engineer at the [Yale Institute for Network Science (YINS)](https://yins.yale.edu/), and earlier a Research Assistant at the [Centre for Research & Technology Hellas (CERTH)](https://www.certh.gr/)/[INAB](https://www.inab.certh.gr/).
+  I’m a Ph.D. candidate in Electrical and Computer Engineering at Yale, advised by Prof. [Leandros Tassiulas](https://engineering.yale.edu/research-and-faculty/faculty-directory/leandros-tassiulas). My research sits at the intersection of AI and networked systems, with a focus on Collaborative Learning (Federated, Split) for multimodal models under communication and compute constraints. Before the Ph.D., I interned at [Nokia Bell Labs](https://www.bell-labs.com/) (Networking Research, 2025) and was a Research Engineer at the [Yale Institute for Network Science (YINS)](https://yins.yale.edu/). Earlier, I was a Research Assistant at the [Centre for Research & Technology Hellas (CERTH)](https://www.certh.gr/)/[INAB](https://www.inab.certh.gr/).
+
+  I am seeking research internship opportunities for Summer 2027.
 
 affiliations:
   - name: Yale University
@@ -56,28 +58,28 @@ education:
 
 experience:
   - role: Networking Research Intern
-    org: Nokia Bell Labs
+    org: Nokia Bell Labs, Murray Hill, NJ
     start: 2025-06-01
     end: 2025-08-31
     summary: |
-      Engineered a scalable Clustered Federated Learning framework for joint anomaly detection and attack classification in resource-constrained IoT environments (paper in preparation).
+      Built CLAD, a clustered federated learning framework for IoT anomaly detection and attack classification.
   - role: Graduate Researcher
     org: Yale University
     start: 2023-08-01
     summary: |
-      Co-designed compression modules for Split Learning (up to ~4× less network usage). Investigating Split Federated Learning with multimodality and LLMs under communication and compute constraints. Collaborating on NSF-funded multi-university projects.
+      Split and federated learning for multimodal systems under communication constraints.
   - role: Research Engineer
-    org: Yale University / YINS
+    org: Yale University
     start: 2021-11-01
     end: 2023-07-31
     summary: |
-      Benchmarked 7 data-loading libraries across vision datasets; developed and maintain an open-source data-loader benchmark framework. Built an Ethereum data scraper and analyzed 2TB+ of blockchain data on DeFi responses to federal monetary policy.
+      Data-loader benchmarking and blockchain analytics.
   - role: Research Assistant
-    org: CERTH / INAB
+    org: CERTH/INAB
     start: 2021-07-01
     end: 2021-10-31
     summary: |
-      Led redesign and refactoring of TRIPR into a Bioconductor package; automated testing workflows with GitHub Actions.
+      Bioinformatics software engineering and CI/CD automation.
 
 skills:
   - name: Programming Languages
