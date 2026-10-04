@@ -1,4 +1,5 @@
-{{/* Display author list. Owner shown abbreviated (I. Ofeidis) and bold. */}}
+{{/* Display author list. Owner shown abbreviated (I. Ofeidis) and bold.
+    Coauthors render as plain text (no taxonomy profile links). */}}
 
 {{- $authors := .Params.authors -}}
 
@@ -10,7 +11,6 @@
   {{ range $index, $raw := $authors }}
     {{- $slug := $raw | urlize -}}
     {{- $profile := partial "functions/get_author_profile" (dict "slug" $slug "title" $raw) -}}
-    {{- $termPage := site.GetPage (printf "/authors/%s" $slug) -}}
     {{- $display := $profile.title | default $raw -}}
     {{- $highlight_name := $profile.is_owner -}}
 
@@ -21,13 +21,7 @@
     {{- end -}}
 
     {{- if gt $index 0 }}, {{ end -}}
-    <span {{ if $highlight_name }}class="font-bold"{{ end }}>
-      {{- if and $termPage (not $highlight_name) -}}
-        <a href="{{ $termPage.RelPermalink }}">{{ $display }}</a>
-      {{- else -}}
-        {{ $display }}
-      {{- end -}}
-    </span>
+    <span {{ if $highlight_name }}class="font-bold"{{ end }}>{{ $display }}</span>
     {{- if isset $.Params "author_notes" -}}
       {{- with (index $.Params.author_notes $index) -}}
         <span class="relative inline-block ml-1" x-data="{ tooltip: false }">
