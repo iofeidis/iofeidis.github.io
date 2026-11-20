@@ -48,6 +48,17 @@ sections:
       title: Awards
       username: me
   - block: collection
+    id: posts
+    content:
+      title: Posts & Media
+      count: 3
+      filters:
+        folders:
+          - post
+    design:
+      view: card
+      columns: '1'
+  - block: collection
     id: publications
     content:
       title: Publications
