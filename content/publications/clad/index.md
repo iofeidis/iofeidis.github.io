@@ -6,10 +6,14 @@ authors:
   - R. Bhatia
   - L. Tassiulas
   - T. V. Lakshman
-date: "2026-05-01T00:00:00Z"
+date: "2027-05-01T00:00:00Z"
+# Keep publishDate in the past: Hugo hides pages with a future publishDate.
 publishDate: "2026-05-01T00:00:00Z"
-publication_types: ["article"]
-peer_reviewed: false
+publication_types: ["paper-conference"]
+publication:
+  name: "IEEE INFOCOM 2027 — IEEE Conference on Computer Communications"
+  short_name: "IEEE INFOCOM"
+peer_reviewed: true
 open_access: true
 abstract: ""
 summary: ""

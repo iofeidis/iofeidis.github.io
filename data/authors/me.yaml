@@ -62,7 +62,7 @@ experience:
     start: 2025-06-01
     end: 2025-08-31
     summary: |
-      Built CLAD, a clustered federated learning framework for IoT anomaly detection and attack classification.
+      Built CLAD, a clustered federated learning framework for IoT anomaly detection and attack classification (accepted to IEEE INFOCOM 2027).
   - role: Graduate Researcher
     org: Yale University
     start: 2023-08-01
