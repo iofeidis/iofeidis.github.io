@@ -9,6 +9,8 @@ tags:
   - Edge AI
   - Video
 featured: true
+# Listed first on the Posts page (see layouts/post/list.html).
+pinned: true
 ---
 
 I'm featured in this video from the [For the Love of Science](https://www.youtube.com/@NAChristakis) channel, *Using AI without Big AI*.
