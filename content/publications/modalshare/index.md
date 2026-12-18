@@ -1,15 +1,16 @@
 ---
-title: "Contribution-Aware Bandwidth Allocation for Multimodal Split Learning"
+title: "ModalShare: Contribution-Aware Budget Allocation for Multimodal Split Learning"
 authors:
   - me
   - L. Tassiulas
-date: "2026-09-01T00:00:00Z"
+date: "2027-04-01T00:00:00Z"
+# Keep publishDate in the past: Hugo hides pages with a future publishDate.
 publishDate: "2026-09-01T00:00:00Z"
-publication_types: ["article"]
+publication_types: ["paper-conference"]
 publication:
-  name: "arXiv"
-  short_name: "arXiv"
-peer_reviewed: false
+  name: "ICLR 2027 — International Conference on Learning Representations"
+  short_name: "ICLR"
+peer_reviewed: true
 open_access: true
 abstract: ""
 summary: ""
